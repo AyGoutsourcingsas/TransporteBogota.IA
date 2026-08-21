@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.1.1, pluggy-1.6.0 -- /usr/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /home/claude/transporte_ia
+plugins: hypothesis-6.165.10
+collecting ... collected 16 items
+
+tests/test_analisis_texto.py::test_limpiar_texto_quita_url_y_puntuacion PASSED [  6%]
+tests/test_analisis_texto.py::test_tokenizar_quita_stopwords PASSED      [ 12%]
+tests/test_analisis_texto.py::test_etiquetar_sentimiento_umbrales PASSED [ 18%]
+tests/test_analisis_texto.py::test_procesar_dataframe_agrega_columnas PASSED [ 25%]
+tests/test_analisis_texto.py::test_limpiar_texto_nunca_falla PASSED      [ 31%]
+tests/test_analisis_texto.py::test_puntaje_sentimiento_es_consistente PASSED [ 37%]
+tests/test_data_collection.py::test_recolectar_datos_columnas PASSED     [ 43%]
+tests/test_data_collection.py::test_recolectar_datos_no_vacio PASSED     [ 50%]
+tests/test_data_collection.py::test_zonas_y_rutas_validas PASSED         [ 56%]
+tests/test_data_collection.py::test_recolectar_datos_tamano_arbitrario PASSED [ 62%]
+tests/test_data_collection.py::test_ids_unicos PASSED                    [ 68%]
+tests/test_optimizacion_rutas.py::test_zonas_criticas_columnas PASSED    [ 75%]
+tests/test_optimizacion_rutas.py::test_zonas_criticas_orden_descendente PASSED [ 81%]
+tests/test_optimizacion_rutas.py::test_generar_propuestas_rango_porcentaje PASSED [ 87%]
+tests/test_optimizacion_rutas.py::test_generar_propuestas_no_excede_top_n PASSED [ 93%]
+tests/test_optimizacion_rutas.py::test_rutas_criticas_subconjunto_de_rutas_reales PASSED [100%]
+
+============================== 16 passed in 3.54s ==============================

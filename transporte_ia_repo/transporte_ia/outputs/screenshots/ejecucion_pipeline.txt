@@ -1,0 +1,48 @@
+======================================================================
+PASO 1/5 · Configuracion del entorno verificada (pandas, numpy,
+           matplotlib, pytest, hypothesis).
+======================================================================
+
+PASO 2/5 · Recolectando publicaciones de redes sociales y foros...
+  -> 1500 publicaciones recolectadas.
+  -> Fuentes: ['Facebook', 'Foro PQR Movilidad', 'Reddit r/Bogota', 'Twitter/X']
+
+PASO 3/5 · Preprocesando texto y calculando sentimiento...
+sentimiento
+negativo    1160
+neutro       231
+positivo     109
+
+PASO 4/5 · Identificando patrones criticos y generando propuestas...
+
+Top 5 zonas criticas:
+           zona  quejas
+    Portal Suba      84
+Portal Americas      64
+       Ricaurte      63
+   Portal Norte      61
+ Suba Calle 116      54
+
+Propuestas de optimizacion de frecuencia (top 8 rutas):
+                          ruta zona_mas_afectada  quejas  porcentaje_quejas          franja_horaria_prioritaria  aumento_frecuencia_propuesto_%
+      alimentador Portal Norte          Ricaurte      82               11.2 5:00-8:00 / 16:00-19:00 (hora pico)                              35
+               SITP zonal Usme            Heroes      74               10.1 5:00-8:00 / 16:00-19:00 (hora pico)                              33
+               SITP zonal Bosa       Portal Suba      69                9.5 5:00-8:00 / 16:00-19:00 (hora pico)                              31
+            SITP zonal Kennedy       Portal Suba      67                9.2 5:00-8:00 / 16:00-19:00 (hora pico)                              30
+          SITP zonal Chapinero       Portal Suba      67                9.2 5:00-8:00 / 16:00-19:00 (hora pico)                              30
+       biciusuario alimentador       Portal Suba      65                8.9 5:00-8:00 / 16:00-19:00 (hora pico)                              30
+      TransMilenio troncal NQS       Portal Suba      65                8.9 5:00-8:00 / 16:00-19:00 (hora pico)                              30
+TransMilenio troncal Autonorte         Portal 80      64                8.8 5:00-8:00 / 16:00-19:00 (hora pico)                              30
+
+PASO 5/5 · Generando graficas para el informe...
+  -> 6 graficas guardadas en outputs/charts/
+
+======================================================================
+VALIDACION · Resumen de metricas de control del pipeline
+======================================================================
+Total de publicaciones procesadas : 1500
+Publicaciones con categoria critica: 730
+% de sentimiento negativo          : 77.3%
+Zona con mas quejas criticas        : Portal Suba (84 quejas)
+Ruta priorizada para aumento freq.   : alimentador Portal Norte (+35%)
+Pipeline finalizado correctamente.
